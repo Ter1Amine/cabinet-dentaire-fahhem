@@ -1,0 +1,34 @@
+# Claude Code — réglages personnels
+.claude/settings.local.json
+
+# Secrets / environnement
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Sauvegardes de la base (données patients : ne jamais versionner)
+backups/
+*.dump
+*.sql.gz
+
+# Divers
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
